@@ -187,7 +187,8 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "fresh"
+    "refreshStatus": "stale",
+    "boardRefreshError": "Could not read BOARD.txt from branch 'match-01': GitHub returned HTTP 429."
   },
   {
     "workshopId": "2026-11-06-sokedai",
