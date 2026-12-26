@@ -443,8 +443,7 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match-03': <urlopen error [Errno 104] Connection reset by peer>."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
