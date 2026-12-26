@@ -79,8 +79,7 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match-01': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
@@ -116,8 +115,7 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match-01': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
@@ -227,8 +225,7 @@
       "Invalid BOARD.txt: Invalid turn parity: Player O has 3 moves, Player X has 2. Player X moves first, so O cannot exceed X."
     ],
     "failureKind": "invalid_board",
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
@@ -266,8 +263,7 @@
       "Invalid BOARD.txt: Invalid turn parity: Player O has 5 moves, Player X has 4. Player X moves first, so O cannot exceed X."
     ],
     "failureKind": "invalid_board",
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match-01': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
@@ -339,8 +335,7 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match-03': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
@@ -520,8 +515,7 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'match02': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-06-sokedai",
@@ -640,8 +634,7 @@
       "Invalid BOARD.txt: Row 2 must contain three cells separated by single spaces: '. o .'."
     ],
     "failureKind": "invalid_board",
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 're-match': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   },
   {
     "workshopId": "2026-11-10-riken",
@@ -701,7 +694,6 @@
     ],
     "errors": [],
     "failureKind": null,
-    "refreshStatus": "stale",
-    "boardRefreshError": "Could not read BOARD.txt from branch 'rematch': GitHub returned HTTP 503."
+    "refreshStatus": "fresh"
   }
 ]
